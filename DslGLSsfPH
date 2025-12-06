@@ -1,0 +1,22 @@
+```
+import random
+
+# Generate a random number between 1 and 100
+random_num = random.randint(1, 100)
+
+# Create a list of random numbers
+random_list = [random.randint(1, 50) for i in range(10)]
+
+# Shuffle the list of random numbers
+random.shuffle(random_list)
+
+# Print out the random number and list
+print("Random number:", random_num)
+print("Random list:", random_list)
+
+# Check if the random number is in the list
+if random_num in random_list:
+    print("Random number is in the list")
+else:
+    print("Random number is not in the list")
+```
